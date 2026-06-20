@@ -1,0 +1,13 @@
+bottle
+cup
+fifty_kwacha_note
+fifty_ngwee_coin
+five_hundred_kwacha_note
+five_kwacha_coin
+one_hundred_kwacha_note
+one_kwacha_coin
+ten_kwacha_note
+twenty_kwacha_note
+two_hundred_kwacha_note
+two_kwacha_coin
+background
