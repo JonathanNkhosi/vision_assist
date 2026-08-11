@@ -8,6 +8,28 @@ The application combines computer vision, on-device machine learning, and text-t
 
 ---
 
+## 📱 Screenshots
+
+### 1. Main Camera & Find Mode
+<!-- Add Screenshot 1 here -->
+
+![Vision Assist - Find Mode](project_1.jpeg)
+
+---
+
+### 2. Object & Currency Recognition
+<!-- Add Screenshot 2 here -->
+
+![Vision Assist - Recognition](project_2.jpeg)
+
+---
+
+### 3. Accessibility Settings
+<!-- Add Screenshot 3 here -->
+
+![Vision Assist - Settings](project_4.jpeg)
+
+---
 
 ## ✨ Features
 
